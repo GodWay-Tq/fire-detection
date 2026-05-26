@@ -1,0 +1,10 @@
+.venv
+.idea
+.claude
+
+logs/
+
+*.pt
+data/
+test_file/
+test_result/

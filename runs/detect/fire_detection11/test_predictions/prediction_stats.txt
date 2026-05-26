@@ -1,0 +1,21 @@
+
+测试集预测统计报告
+====================
+预测图片数量：10
+总检测数量：16
+Fire 检测数量：13
+Smoke 检测数量：3
+平均每张图片检测数：1.60
+
+详细结果:
+
+Img_8096_jpg.rf.d8fb8708b6359321c7e6d05debdca5dc.jpg: 1 个检测 (Fire)
+CarOne438_png.rf.db29487626a9b47585d8d5039f60e7d7.jpg: 2 个检测 (Fire, Fire)
+FireDataTwo3485_png.rf.559e650d6a33e8519f3e9527b71c8090.jpg: 1 个检测 (Fire)
+FireDataTwo2637_png.rf.9a736111422b532ee3a30178c9f87af8.jpg: 2 个检测 (Fire, Smoke)
+Img_25985_jpg.rf.4434ba21f5bd3c3651c41cfb2cf2776e.jpg: 1 个检测 (Fire)
+Img_25896_jpg.rf.5f2bcd429f2385a214bfb0fa5918568c.jpg: 1 个检测 (Fire)
+Img_25929_jpg.rf.17a26b1c8a85ea0665e52df186960384.jpg: 1 个检测 (Fire)
+Img_7912_jpg.rf.617bc596247752a739359edb23cf0ef7.jpg: 2 个检测 (Fire, Smoke)
+CarThree608_png.rf.a5ad079b219558783c4dd091f2b579a6.jpg: 1 个检测 (Fire)
+ATragicDayFireStormMannford3825_png.rf.eaec5f98adb21fae6120b99a48d5b497.jpg: 4 个检测 (Fire, Fire, Smoke, Fire)
